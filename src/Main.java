@@ -59,6 +59,7 @@ public class TaxiTicket {
         System.out.println("Destination    : " + destination);
         System.out.println("Price          : " + price);
         System.out.println("Final Price    : " + (price + (price * TAX_RATE))); // Price including 10% tax
+        System.out.println();
     }
 
     // Method to display full info including duration and speed
